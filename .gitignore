@@ -1,0 +1,13 @@
+.DS_Store
+data/
+output/
+renv/library/
+renv/staging/
+renv/cellar/
+renv/local/
+renv/lock/
+renv/python/
+renv/sandbox/
+.Rproj.user
+.Rhistory
+.RData

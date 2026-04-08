@@ -1,0 +1,37 @@
+OVERDISPERSION SCREENING MEMO
+Generated: 2026-04-08 01:33:45.731565
+
+CANDIDATE FORMULA:
+exfix_orif ~ Gender + Race + scale(ISS, scale = FALSE) + GCS + 
+    Open + Extremity + scale(Age, scale = FALSE) + Smoke + Drugs + 
+    Alcohol + Cirrhosis + CHF + Diabetes
+
+DATASET:
+  N (total orif rows)   : 126
+  N (complete for model): 126
+
+OVERDISPERSION RESULTS:
+  Pearson dispersion statistic (Poisson)  : 4.386
+  Deviance dispersion statistic (Poisson) : 4.149
+  Severity classification                 : substantial
+
+MODEL COMPARISON:
+  AIC - Poisson           : 942.64
+  AIC - Negative Binomial : 765.12
+  Delta AIC (Pois - NB)   : 177.52
+  LRT p-value             : 6.16e-41
+  NB theta                : 2.986
+  Quasi-Poisson dispersion: 4.386
+
+INTERPRETATION:
+  The Pearson dispersion statistic of 4.39 indicates substantial overdispersion in the Poisson model.
+  Because overdispersion is present, a standard Poisson model is likely
+  to produce standard errors that are too small, leading to confidence
+  intervals that are too narrow and p-values that may be falsely small.
+  Inference should be based on an overdispersion-adjusted model
+  (quasi-Poisson or negative binomial) rather than the standard Poisson.
+
+SELECTED APPROACH:
+  Final model choice is made in 03_final_model.R.
+  Default selection is negative binomial (proper likelihood, AIC comparable).
+  Quasi-Poisson is reported as a sensitivity check in 04_sensitivity_analysis.R.

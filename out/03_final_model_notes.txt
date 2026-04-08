@@ -1,0 +1,28 @@
+FINAL MODEL NOTES
+Generated: 2026-04-08 01:33:45.742167
+
+MODEL TYPE:
+  negbin
+
+FORMULA:
+  exfix_orif ~ Gender + Race + scale(ISS, scale = FALSE) + GCS +        Open + Extremity + scale(Age, scale = FALSE) + Smoke + Drugs +        Alcohol + Cirrhosis + CHF + Diabetes
+
+DATASET:
+  N (observations used): 126
+
+FIT STATISTICS:
+  Residual deviance: 132.51
+  Residual df      : 111
+  AIC              : 765.12
+  NB theta         : 2.986
+
+CI METHOD:
+  Wald intervals: estimate +/- 1.96 * SE on log scale, then exponentiated.
+  This is consistent across all model types in this workflow.
+
+INTERPRETATION NOTES:
+  Exponentiated estimates are incidence rate ratios (IRR).
+  IRR > 1: predictor associated with more days to ORIF.
+  IRR < 1: predictor associated with fewer days to ORIF.
+  These are the manuscript-facing results.
+  Sensitivity analysis across model families is in 04_sensitivity_analysis.R.
