@@ -1,0 +1,7 @@
+"group","variable","n","mean","sd","median","q1","q3","min","max"
+"Black or African American","Age",82,39,13.943,36,28,52,16,69
+"Black or African American","ISS",82,11.707,10.867,9,4.25,13,4,57
+"Black or African American","admission_exfix",82,0.963,1.048,1,0,1,0,6
+"White","Age",44,51.205,18.891,54,34.5,67.25,20,87
+"White","ISS",44,8.795,6.853,5,4,9.25,4,29
+"White","admission_exfix",44,0.932,1.228,1,0,1,0,6

@@ -1,0 +1,41 @@
+"group","variable","level","n","percent"
+"Black or African American","Alcohol","No",45,54.9
+"Black or African American","Alcohol","Yes",37,45.1
+"White","Alcohol","No",18,40.9
+"White","Alcohol","Yes",26,59.1
+"Black or African American","CHF","No",80,97.6
+"Black or African American","CHF","Yes",2,2.4
+"White","CHF","No",44,100
+"Black or African American","Cirrhosis","No",82,100
+"White","Cirrhosis","No",43,97.7
+"White","Cirrhosis","Yes",1,2.3
+"Black or African American","Diabetes","No",70,85.4
+"Black or African American","Diabetes","Yes",12,14.6
+"White","Diabetes","No",43,97.7
+"White","Diabetes","Yes",1,2.3
+"Black or African American","Drugs","No",60,73.2
+"Black or African American","Drugs","Yes",22,26.8
+"White","Drugs","No",41,93.2
+"White","Drugs","Yes",3,6.8
+"Black or African American","Extremity","Ankle",23,28
+"Black or African American","Extremity","Femur",22,26.8
+"Black or African American","Extremity","Tibia/Fibula",37,45.1
+"White","Extremity","Ankle",14,31.8
+"White","Extremity","Femur",8,18.2
+"White","Extremity","Tibia/Fibula",22,50
+"Black or African American","GCS","15",73,89
+"Black or African American","GCS","<15",9,11
+"White","GCS","15",42,95.5
+"White","GCS","<15",2,4.5
+"Black or African American","Insurance","Commercial",23,28
+"Black or African American","Insurance","Government",59,72
+"White","Insurance","Commercial",31,70.5
+"White","Insurance","Government",13,29.5
+"Black or African American","Open","No",61,74.4
+"Black or African American","Open","Yes",21,25.6
+"White","Open","No",29,65.9
+"White","Open","Yes",15,34.1
+"Black or African American","Smoke","No",51,62.2
+"Black or African American","Smoke","Yes",31,37.8
+"White","Smoke","No",40,90.9
+"White","Smoke","Yes",4,9.1

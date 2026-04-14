@@ -1,0 +1,36 @@
+DESCRIPTIVE DIAGNOSTICS MEMO
+Generated: 2026-04-14 13:51:51.734791
+
+DATASET:
+  N: 126
+
+OUTCOME: exfix_orif
+  Mean: 7.77
+  SD: 6.37
+  Median: 7
+  IQR: 4 to 9
+  Range: 0 to 36
+  Zeros: 3
+  Variance-to-mean ratio: 5.223
+
+INTERPRETATION GUIDE:
+  Review the histogram and variance-to-mean ratio before choosing a count model.
+  A variance-to-mean ratio well above 1 supports checking for overdispersion.
+  Review group boxplots to understand crude differences by Gender, Race, and Extremity.
+  Review covariate tables to see whether Gender or Race groups differ clinically.
+
+FILES WRITTEN:
+  out/10_outcome_overall.csv
+  out/10_outcome_by_gender.csv
+  out/10_outcome_by_race.csv
+  out/10_outcome_by_extremity.csv
+  out/10_continuous_by_gender.csv
+  out/10_continuous_by_race.csv
+  out/10_categorical_by_gender.csv
+  out/10_categorical_by_race.csv
+  out/10_hist_exfix_orif.png
+  out/10_box_exfix_orif_by_gender.png
+  out/10_box_exfix_orif_by_race.png
+  out/10_box_exfix_orif_by_extremity.png
+  out/10_hist_continuous_covariates.png
+  out/10_bar_categorical_covariates.png
